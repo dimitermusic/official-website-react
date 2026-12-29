@@ -3,12 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <title>Dimiter Yordanov - Official Website</title>
     <meta
       name="description"
       content="Official website of Dimiter Yordanov, American film/TV composer and recording artist (Dimiter). Original scores and the EPs 'Lie to Me' and 'Wonder'."
     />
     <meta name="author" content="Dimiter Yordanov" />
+    <link rel="canonical" href="https://www.dimitermusic.com/" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:title" content="Dimiter Yordanov - Official Website" />
@@ -16,7 +20,7 @@
       property="og:description"
       content="Official website of Dimiter Yordanov, American film/TV composer and recording artist (Dimiter). Original scores and the EPs 'Lie to Me' and 'Wonder'."
     />
-    <meta property="og:url" content="https://www.dimitermusic.com" />
+    <meta property="og:url" content="https://www.dimitermusic.com/" />
     <meta property="og:type" content="profile" />
     <meta
       property="og:image"
@@ -28,7 +32,7 @@
     <meta name="twitter:title" content="Dimiter Yordanov - Official Website" />
     <meta
       name="twitter:description"
-      content="Official website of Dimiter Yordanov, American film/TV composer and recording artist (Dimiter)."
+      content="Official website of Dimiter Yordanov, American film/TV composer and recording artist (Dimiter). Original scores and the EPs 'Lie to Me' and 'Wonder'."
     />
     <meta
       name="twitter:image"
@@ -43,7 +47,7 @@
         "@id": "https://www.dimitermusic.com/#person",
         "name": "Dimiter Yordanov",
         "alternateName": "Dimiter",
-        "url": "https://www.dimitermusic.com",
+        "url": "https://www.dimitermusic.com/",
         "image": "https://m.media-amazon.com/images/M/MV5BMTZhMDI4YTktMWRmYS00YjgwLWJhZmYtYjA1MzNkOWJkZWZiXkEyXkFqcGc@._V1_.jpg",
         "description": "Dimiter Yordanov is an American musician, singer-songwriter, and film/TV composer best known for composing scores for film and television and recording as Dimiter.",
         "jobTitle": ["Composer", "Musician"],
@@ -75,10 +79,11 @@
         ],
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://www.dimitermusic.com"
+          "@id": "https://www.dimitermusic.com/"
         },
         "knowsAbout": [
           "Film Scoring",
+          "Commercial Music",
           "Singing",
           "Classical Piano",
           "Songwriting"
@@ -86,7 +91,7 @@
       }
     </script>
 
-    <!-- Film & TV Credits -->
+    <!-- Film, TV & Commercial Credits -->
     <script type="application/ld+json">
       [
         {
@@ -97,6 +102,18 @@
           "genre": "Documentary",
           "inLanguage": "English",
           "musicBy": { "@id": "https://www.dimitermusic.com/#person" }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "MusicRecording",
+          "name": "Rain",
+          "description": "Featured song from The Kindness Diaries (Netflix / Discovery+).",
+          "byArtist": { "@id": "https://www.dimitermusic.com/#person" },
+          "isPartOf": {
+            "@type": "TVSeries",
+            "name": "The Kindness Diaries",
+            "url": "https://www.imdb.com/title/tt6786518/"
+          }
         },
         {
           "@context": "https://schema.org",
@@ -114,6 +131,15 @@
         {
           "@context": "https://schema.org",
           "@type": "Movie",
+          "name": "Bad Country",
+          "url": "https://www.imdb.com/title/tt2350892/",
+          "genre": "Thriller",
+          "inLanguage": "English",
+          "musicBy": { "@id": "https://www.dimitermusic.com/#person" }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Movie",
           "name": "The Kindness Within",
           "url": "https://www.imdb.com/title/tt14926940/",
           "genre": "Documentary",
@@ -123,6 +149,13 @@
             "Best Documentary at Beverly Hills Film Festival"
           ],
           "musicBy": { "@id": "https://www.dimitermusic.com/#person" }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "CreativeWork",
+          "name": "Tommy Bahama TV & Social Campaigns",
+          "description": "Original campaign music composed for Tommy Bahama television and social media campaigns.",
+          "creator": { "@id": "https://www.dimitermusic.com/#person" }
         }
       ]
     </script>
@@ -133,7 +166,7 @@
         "@context": "https://schema.org",
         "@type": "MusicAlbum",
         "name": "Lie to Me",
-        "url": "https://www.dimitermusic.com",
+        "url": "https://www.dimitermusic.com/",
         "image": "https://i.imgur.com/qtvamrz.jpeg",
         "byArtist": {
           "@type": "Person",
@@ -182,7 +215,7 @@
         "@context": "https://schema.org",
         "@type": "MusicAlbum",
         "name": "Wonder",
-        "url": "https://www.dimitermusic.com",
+        "url": "https://www.dimitermusic.com/",
         "image": "https://i.imgur.com/5AVWM5G.jpeg",
         "byArtist": {
           "@type": "Person",
@@ -227,5 +260,38 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>
+          Dimiter Yordanov (Dimiter) — Film &amp; TV Composer and Recording
+          Artist
+        </h1>
+        <p>
+          Dimiter Yordanov is an American film/TV composer, singer-songwriter,
+          and recording artist (recording as Dimiter). Original scores for film,
+          television, and commercial campaigns, plus the EPs Lie to Me (2021)
+          and Wonder (2020).
+        </p>
+        <h2>Selected Credits</h2>
+        <ul>
+          <li>
+            The Kindness Diaries (Netflix / Discovery+) — Complete Original
+            Score &amp; Featured Song "Rain"
+          </li>
+          <li>
+            You Cannot Kill David Arquette (Hulu / Super Ltd / Neon) — Lead
+            Composer
+          </li>
+          <li>Bad Country (Sony Pictures / Prime Video) — Original Songs</li>
+          <li>The Kindness Within (Prime Video) — Complete Original Score</li>
+          <li>Tommy Bahama — TV &amp; Social Campaigns</li>
+        </ul>
+        <h2>Recording Releases (as Dimiter)</h2>
+        <ul>
+          <li>Lie to Me (EP, 2021)</li>
+          <li>Wonder (EP, 2020)</li>
+        </ul>
+      </main>
+    </noscript>
   </body>
 </html>
